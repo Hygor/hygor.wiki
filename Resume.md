@@ -1,0 +1,1 @@
+![](http://hygorbudny.com/images/hygorbudny.cv.svg)
