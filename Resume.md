@@ -1,1 +1,1 @@
-![](http://hygorbudny.com/images/hygorbudny.cv.svg)
+![Hygor Budny's Resume](https://hygorbudny.com/images/hygorbudny.cv.svg)
